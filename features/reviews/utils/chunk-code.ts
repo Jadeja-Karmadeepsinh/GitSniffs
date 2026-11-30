@@ -1,13 +1,11 @@
 import type { CodeChunk, PrFile } from "@/features/reviews/types/review";
 
-const MAX_CHUNK_LINES = 80; //TODO: learn about this chunk lines
+const MAX_CHUNK_LINES = 80; 
 
-//TODO: learn about part
 function buildChunkId(prNumber: number, filePath: string, part: number) {
     return `pr-${prNumber}--${filePath}--part-${part}`;
 }
 
-//TODO: learn how chunking is done
 export function chunkPrFiles(prNumber: number, files: PrFile[]): CodeChunk[] {
     const chunks: CodeChunk[] = [];
   
